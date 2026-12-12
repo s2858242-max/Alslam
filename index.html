@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10251f" />
+  <meta name="description" content="موقع السلام — عبارات التحية الإسلامية بخطوط عربية متنوعة، قابلة للنسخ والتخصيص." />
+  <title>السَّلَام — تحيّةٌ بخطوطٍ شتّى</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cairo:wght@400;500;600;700;800&family=Changa:wght@400;500;600;700&family=El+Messiri:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Lateef:wght@400;700&family=Mada:wght@400;500;600;700;800&family=Almarai:wght@400;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@400;500;600;700&family=Rubik:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="الصفحة الرئيسية"><span class="brand-mark">س</span><span>السَّلَام</span></a>
+    <nav><a href="#fonts">معرض الخطوط</a><a href="#phrases">العبارات</a><a href="#about">عن الموقع</a></nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="تغيير المظهر">◐</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> تحيّةٌ طيّبة وأثرٌ جميل</div>
+      <h1>للسَّلَامِ <em>حُروفٌ</em><br>تليقُ بجمالِه.</h1>
+      <p class="hero-copy">اكتشف عبارة السلام والتحية الإسلامية بأجمل الخطوط العربية، جرّب، خصّص، وانسخ ما يعجبك.</p>
+      <a class="primary-btn" href="#fonts">اكتشف الخطوط <span>↓</span></a>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-calligraphy">السَّلَامُ<br><small>عَلَيْكُمْ</small></div>
+        <span class="spark spark-a">✳</span><span class="spark spark-b">✧</span><span class="spark spark-c">✦</span>
+      </div>
+      <div class="hero-note">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div><div class="section-kicker">01 / الفكرة</div><h2>كلمةٌ صغيرة،<br><span>ومعنى كبير.</span></h2></div>
+      <p>السلام تحيّةُ المودّة والطمأنينة. جمعنا لك عبارات السلام في مساحة واحدة، لتراها بأكثر من أسلوب كتابي وتختار الشكل الأقرب لذوقك.</p>
+    </section>
+
+    <section class="font-section section-wrap" id="fonts">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 / جرّب بنفسك</div><h2>معرض الخطوط</h2><p>اكتب عبارتك، ثم شاهدها بأكثر من خط عربي.</p></div>
+        <span class="count-pill" id="fontCount">15 خطًا</span>
+      </div>
+      <div class="editor-panel">
+        <label for="customText">عبارتك</label>
+        <textarea id="customText" rows="2">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ</textarea>
+        <div class="editor-actions">
+          <div class="quick-texts">
+            <button class="quick active" data-text="السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ">التحية الكاملة</button>
+            <button class="quick" data-text="وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ">الرد على السلام</button>
+            <button class="quick" data-text="السَّلَامُ عَلَيْكُمْ">السلام عليكم</button>
+          </div>
+          <button class="outline-btn" id="clearText">مسح النص</button>
+        </div>
+      </div>
+      <div class="toolbar">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">الكل</button>
+          <button class="filter" data-filter="classic">كلاسيكي</button>
+          <button class="filter" data-filter="modern">حديث</button>
+          <button class="filter" data-filter="decorative">زخرفي</button>
+        </div>
+        <div class="search-wrap"><span>⌕</span><input id="fontSearch" type="search" placeholder="ابحث عن خط..." aria-label="ابحث عن خط"></div>
+      </div>
+      <div class="font-grid" id="fontGrid"></div>
+    </section>
+
+    <section class="phrases-section section-wrap" id="phrases">
+      <div class="section-heading">
+        <div><div class="section-kicker">03 / عبارات مختارة</div><h2>تحيّاتٌ من القلب</h2><p>اختر عبارة وانسخها بضغطة واحدة.</p></div>
+      </div>
+      <div class="phrase-grid">
+        <article class="phrase-card"><span>01</span><p>السَّلَامُ عَلَيْكُمْ</p><button data-copy="السَّلَامُ عَلَيْكُمْ">نسخ العبارة ↗</button></article>
+        <article class="phrase-card"><span>02</span><p>وَعَلَيْكُمُ السَّلَامُ</p><button data-copy="وَعَلَيْكُمُ السَّلَامُ">نسخ العبارة ↗</button></article>
+        <article class="phrase-card"><span>03</span><p>السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ</p><button data-copy="السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ">نسخ العبارة ↗</button></article>
+        <article class="phrase-card"><span>04</span><p>وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ</p><button data-copy="وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ">نسخ العبارة ↗</button></article>
+      </div>
+    </section>
+
+    <section class="closing section-wrap">
+      <div class="closing-mark">س</div>
+      <p>انشر السلام،<br><span>فالكلمة الطيّبة تبقى.</span></p>
+      <button class="primary-btn" id="copyGreeting">انسخ تحية السلام <span>↗</span></button>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">س</span><span>السَّلَام</span></a><span>صُنع بحبّ اللغة العربية</span><span>© 2026</span></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite">تم النسخ بنجاح</div>
+  <script src="script.js"></script>
+</body>
+</html>
